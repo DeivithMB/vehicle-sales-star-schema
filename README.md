@@ -92,6 +92,11 @@ Antes de publicar, os números do modelo foram conferidos contra consultas diret
 | Cálculos | DAX (`CALCULATE`, `USERELATIONSHIP`, `SUMX`, `RELATED`, `DIVIDE`, `SWITCH`) |
 | Visualização | Power BI Desktop + Service (Publicar na Web), Azure Maps |
 
+## Como usei IA neste projeto
+Fiz esta versão com o **Claude (Anthropic)** como assistente de estudo e revisão, junto com o curso de Power BI:
+- **A IA** explicou o modelo estrela, a diferença entre relação ativa e inativa (`USERELATIONSHIP`), ajudou a encontrar a causa do mapa confundir siglas de estados e revisou as medidas DAX.
+- **Eu** montei o modelo no Power BI, escrevi as medidas, ajustei as interações entre os visuais e validei cada indicador contra consultas no PostgreSQL ([`validation_queries.sql`](validation_queries.sql)) antes de publicar.
+
 ## Arquivos
 | Arquivo | Conteúdo |
 |---|---|
